@@ -1,5 +1,7 @@
 # Customer Shopping Behavior — Exploratory Data Analysis
 
+![Customer Shopping Behavior Analysis](portfolio-images/01-shopping-eda-cover.jpg)
+
 A reproducible portfolio demonstration exploring **simulated** retail shopping transactions in 2025. The fictional case uses GHS for illustration and does not describe any real customer, retailer or client engagement.
 
 ## Business questions
@@ -50,7 +52,7 @@ One row is a single-category transaction, not a multi-item basket. Net sales = q
 Repeat customer rate counts customers with 2+ transactions among customers observed in 2025; it is not a retention or churn estimate. Channel and discount comparisons are descriptive, not causal. Synthetic price levels, category probabilities, calendar weights and independent customer assignments shape the results. Do not generalize or treat this as a real client project.
 
 ## Validation
-Seven unit tests cover schema, duplicates, conflicting IDs, reproducibility, valid keys, calculation and roll-up checks. Notebook cells were executed sequentially using Python and saved with outputs; the build environment did not have a Jupyter kernel or notebook validator installed. Rerun locally in Jupyter to confirm the actual kernel experience.
+Seven unit tests cover schema, duplicates, conflicting IDs, reproducibility, valid keys, calculation and roll-up checks. All seven automated tests passed locally on macOS using Python 3.12.8. The analytical results were reproduced successfully, and the complete Jupyter Notebook executed without errors.
 
 ## Attribution
 AI-assisted portfolio demonstration prepared for Emmanuel Robertson. Review and understand the notebook before publishing or describing the work to clients. No external dataset or personal information is used.
