@@ -1,0 +1,17 @@
+{
+  "audit": {
+    "raw_rows": 3060,
+    "duplicates_removed": 60,
+    "invalid_rows_removed": 12,
+    "retained_rows": 2988,
+    "unknown_channel_retained": 44
+  },
+  "kpis": {
+    "transactions": 2988,
+    "customers": 691,
+    "net_sales_ghs": 492969.57,
+    "avg_order_ghs": 164.98,
+    "repeat_customer_pct": 93.78,
+    "median_order_ghs": 92.93
+  }
+}
